@@ -6,7 +6,7 @@
 
 I left an Azure virtual machine (a cloud computer) open online for five days in December 2026, on purpose. I ran eight tests and interviewed two New Zealand business owners to find out what works.
 
-**[Read the full report (PDF)](report.pdf)** · [How I set it up](setup.md) · [My eight tests](tests.md) · [How I scored the options](options.md)
+**[Read the full report (PDF)](report.pdf)**
 
 ## What I found
 
