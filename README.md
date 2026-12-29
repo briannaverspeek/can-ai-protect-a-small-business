@@ -71,7 +71,7 @@ An AI assistant supported me in planning, setting up and writing up this project
 
 ## About me
 
-I'm Brianna Verspeek, a Bachelor of Commerce student at the University of Auckland, majoring in Information Systems and Management and graduating in 2028. I spent a semester on exchange at Stony Brook University, SUNY, in 2026.
+I'm Brianna Verspeek, a Bachelor of Commerce student at the University of Auckland, majoring in Information Systems and Management and graduating in 2028. I spent a semester on exchange at State University of New York, Stony Brook, in 2026.
 
 I'm looking for internships, graduate and junior roles in tech project coordination, tech business analysis, or anywhere business meets technology. The whole project took six days and cost NZ$2.53 of student credit. The virtual machine has since been deleted.
 
